@@ -237,7 +237,7 @@ private:
     }
 };
 
-}  // namespace
+}  
 
 int main() {
     TcpServer server;
