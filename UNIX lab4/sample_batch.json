@@ -1,0 +1,17 @@
+{
+  "delay_sec": 0.5,
+  "vehicles": [
+    {"vin": "1HGCM82633A004352", "power_hp": 160, "weight_kg": 1450},
+    {"vin": "WBA3A5C58DF356789", "power_hp": 245, "weight_kg": 1520},
+    {"vin": "WDDGF4HB2CA654321", "power_hp": 204, "weight_kg": 1580},
+    {"vin": "JTDBR32E830012345", "power_hp": 130, "weight_kg": 1200},
+    {"vin": "JH4KA7655MC000001", "power_hp": 200, "weight_kg": 1550},
+    {"vin": "XTA219019K0123456", "power_hp": 106, "weight_kg": 1160},
+    {"vin": "1HGCM82633A004352", "power_hp": 190, "weight_kg": 1490},
+    {"vin": "WBA3A5C58DF356789", "power_hp": 340, "weight_kg": 1620},
+    {"vin": "WDDGF4HB2CA654321", "power_hp": 306, "weight_kg": 1680},
+    {"vin": "JTDBR32E830012345", "power_hp": 150, "weight_kg": 1320},
+    {"vin": "XTA219019K0123456", "power_hp": 90, "weight_kg": 1080},
+    {"vin": "WBA3A5C5ODF356789", "power_hp": 245, "weight_kg": 1520}
+  ]
+}
